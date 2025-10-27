@@ -1,0 +1,17 @@
+# Ignore build/config/platform files for stats
+/android/** linguist-vendored
+/ios/** linguist-vendored
+/linux/** linguist-vendored
+/macos/** linguist-vendored
+/windows/** linguist-vendored
+
+# Ignore Make-related files
+*.mk linguist-vendored
+Makefile linguist-vendored
+
+# Ignore lock, config, and generated files
+*.lock linguist-vendored
+*.log linguist-vendored
+*.yaml linguist-vendored
+*.json linguist-vendored
+
